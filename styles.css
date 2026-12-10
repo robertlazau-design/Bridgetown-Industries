@@ -63,8 +63,8 @@ h2 { font: 800 clamp(44px, 6vw, 88px)/.88 var(--display); text-transform: upperc
 .logo-mark { width: 44px; height: 44px; transform-origin: 50% 50%; }
 .logo-word { width: auto; height: 44px; }
 /* The gear-and-wrench mark cranks like a wrench: once on load, again on hover. */
-.logo-mark.turn-in { animation: crank 1.5s cubic-bezier(.34, .02, .2, 1) .9s 1 both; }
-.logo-mark.turn { animation: crank-again 1.1s cubic-bezier(.34, .02, .2, 1) 1 both; }
+.logo-mark.turn-in { animation: crank 2.2s cubic-bezier(.34, .02, .2, 1) .9s 1 both; }
+.logo-mark.turn { animation: crank-again 1.6s cubic-bezier(.34, .02, .2, 1) 1 both; }
 @keyframes crank {
   0% { transform: rotate(0); }
   16% { transform: rotate(-24deg); }
