@@ -1,14 +1,14 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en" data-pricing="on" data-promise="on">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Bridgetown Industries · Truck &amp; Trailer Repair in Wood Village, OR (mockup)</title>
-<meta name="description" content="Heavy truck and trailer repair off I-84 exit 16 in Wood Village, Oregon. In our bays or on the road. Design mockup for review.">
+<title>Bridgetown Industries · Heavy Truck &amp; Trailer Repair, Wood Village, OR (mockup)</title>
+<meta name="description" content="Heavy truck and trailer repair at I-84 exit 16 in Wood Village, Oregon, since 2014. Shop repairs, road calls, DOT inspections and tires. Design mockup for review.">
 <meta name="robots" content="noindex, nofollow">
-<meta name="theme-color" content="#0B0B0C">
+<meta name="theme-color" content="#0E1116">
 <meta property="og:title" content="Bridgetown Industries: new website mockup">
-<meta property="og:description" content="Truck and trailer repair right off exit 16. A first look at the new site.">
+<meta property="og:description" content="Heavy truck and trailer repair at I-84 exit 16, Wood Village. A first look at the new site.">
 <meta property="og:image" content="https://bridgetown-industries.vercel.app/og-image.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -17,229 +17,236 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800;900&family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="preload" as="image" href="/images/hero-highway-dusk-2000.jpg" imagesrcset="/images/hero-highway-dusk-1000.jpg 1000w, /images/hero-highway-dusk-2000.jpg 2000w" imagesizes="100vw">
+<link rel="preconnect" href="https://images.unsplash.com">
+<link rel="preload" href="/fonts/sofia-sans-extra-condensed-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/sofia-sans-var.woff2" as="font" type="font/woff2" crossorigin>
+<script src="/js-on.js"></script>
 <link rel="stylesheet" href="/styles.css">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 
-<section class="hero" id="top">
-  <img class="hero-photo" src="/images/hero-highway-dusk-2000.jpg" srcset="/images/hero-highway-dusk-1000.jpg 1000w, /images/hero-highway-dusk-2000.jpg 2000w" sizes="100vw" alt="A semi truck with its lights on coming down a two-lane highway at dusk, seen past a car's side mirror" fetchpriority="high">
-  <div class="hero-shade"></div>
-  <div class="hero-fade"></div>
-
-  <header class="site-header">
-    <div class="wrap">
-      <a class="brand" href="#top"><img src="/logo/bridgetown-logo-light.svg" alt="Bridgetown Industries" width="212" height="58"></a>
-      <nav class="nav" aria-label="Main">
-        <a href="#fix">What we fix</a>
-        <a href="#deal">How we work</a>
-        <a href="#find">Find us</a>
-        <a href="#quote">Get a quote</a>
-      </nav>
-      <a class="btn btn-solid call-pill" href="tel:+15036769554" aria-label="Call (503) 676-9554">
-        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>
-        (503) 676-9554
-      </a>
+<header class="hdr">
+  <div class="wrap hdr-in">
+    <a class="logo" href="#main" aria-label="Bridgetown Industries, back to top"><img class="logo-mark" src="/logo/bridgetown-mark.svg" alt="" width="44" height="44"><img class="logo-word" src="/logo/bridgetown-wordmark.svg" alt="" width="117" height="44"></a>
+    <nav class="menu" id="menu" aria-label="Main">
+      <a href="#repairs">Repairs</a>
+      <a href="#road">Road calls</a>
+      <a href="#process">How it works</a>
+      <a href="#shop">The shop</a>
+    </nav>
+    <div class="hdr-right">
+      <p class="status"><span class="status-dot" data-status-dot></span><span data-status>Mon to Fri, 8 to 6</span></p>
+      <a class="hdr-phone" href="tel:+15036769554">(503)&nbsp;676&#8209;9554</a>
+      <a class="btn btn-blue hdr-cta" href="#quote">Request a quote</a>
     </div>
-  </header>
-
-  <div class="hero-body wrap" id="main">
-    <div class="hero-copy">
-      <h1><span class="l1">Right off</span><span class="l2">exit 16.</span></h1>
-      <p class="lede">Heavy truck and trailer repair in Wood Village, Oregon. Semis, trailers, box, bucket and tow trucks, in our bays or where you broke down.</p>
-      <p class="promise-pill" data-when="promise"><img src="/images/gloved-hands-600.jpg" alt=""><span>Photos and a price by text. <strong class="amber">Nothing gets fixed until you say yes.</strong></span></p>
-      <div class="hero-ctas">
-        <a class="btn btn-solid" href="tel:+15036769554">Call the shop</a>
-        <a class="btn btn-ghost" href="#quote">Get a quote</a>
-        <a class="btn-link" href="https://www.google.com/maps/dir/?api=1&amp;destination=23605+NE+Halsey+St+Suite+C+Wood+Village+OR+97060" target="_blank" rel="noopener">Directions</a>
-      </div>
-    </div>
-
-    <figure class="text-card" data-when="promise">
-      <div class="phone">
-        <div class="meta"><span><strong>Text from Bridgetown</strong></span><span>2:14 PM</span></div>
-        <img src="/images/gloved-hands-600.jpg" alt="">
-        <p class="bubble">Found it: a leaking brake chamber on the trailer. Photos above, estimate attached. Want us to fix it?</p>
-        <div class="replies" aria-hidden="true"><span class="yes">Yes, fix it</span><span class="call">Call me</span></div>
-      </div>
-      <figcaption>Example of the text you get before any work starts.</figcaption>
-    </figure>
+    <button class="burger" type="button" aria-controls="menu" aria-expanded="false" aria-label="Open menu"><svg class="i" aria-hidden="true"><use href="/icons.svg#menu"></use></svg></button>
   </div>
+</header>
 
-  <div class="hero-strip">
-    <div class="wrap">
-      <span class="status"><span class="dot" data-status-dot></span><span data-status>Mon–Fri 8 AM – 6 PM</span></span>
-      <span class="addr">23605 NE Halsey St, Suite C · Wood Village</span>
-      <span><span class="amber">★ 4.3</span> on Google · 48 reviews</span>
-      <span data-when="pricing">Labor <span class="amber">$110/hr</span>, posted</span>
+<main id="main">
+
+<section class="hero" aria-labelledby="hero-h">
+  <picture>
+    <source media="(max-width: 700px)" srcset="https://images.unsplash.com/photo-1591768793355-74d04bb6608f?auto=format&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=.45&amp;fp-y=.6&amp;w=800&amp;h=1100&amp;q=70 800w, https://images.unsplash.com/photo-1591768793355-74d04bb6608f?auto=format&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=.45&amp;fp-y=.6&amp;w=1200&amp;h=1650&amp;q=65 1200w" sizes="100vw">
+    <img class="hero-img" src="https://images.unsplash.com/photo-1591768793355-74d04bb6608f?auto=format&amp;fit=crop&amp;w=2000&amp;h=1200&amp;q=70" srcset="https://images.unsplash.com/photo-1591768793355-74d04bb6608f?auto=format&amp;fit=crop&amp;w=1200&amp;h=720&amp;q=70 1200w, https://images.unsplash.com/photo-1591768793355-74d04bb6608f?auto=format&amp;fit=crop&amp;w=2000&amp;h=1200&amp;q=70 2000w, https://images.unsplash.com/photo-1591768793355-74d04bb6608f?auto=format&amp;fit=crop&amp;w=2800&amp;h=1680&amp;q=60 2800w" sizes="100vw" width="2000" height="1200" alt="A blue Kenworth semi hauling a tanker down a wet two-lane road" fetchpriority="high">
+  </picture>
+  <div class="wrap hero-in">
+    <p class="hero-where"><svg class="i" aria-hidden="true"><use href="/icons.svg#pin"></use></svg>I-84, exit 16 · Wood Village, Oregon</p>
+    <h1 id="hero-h"><span class="line"><span>Heavy truck</span></span><span class="line"><span>&amp; trailer repair</span></span></h1>
+    <div class="hero-foot">
+      <p class="hero-lead">Semis, trailers, box trucks, bucket trucks and tow trucks. Pull into our bays, or call and we'll meet you on the road.</p>
+      <div class="hero-actions">
+        <a class="callbox" href="tel:+15036769554"><span class="callbox-k">Broke&nbsp;down?&nbsp;Call&nbsp;the&nbsp;shop</span><span class="callbox-v">(503)&nbsp;676&#8209;9554</span></a>
+        <a class="quotebox" href="#quote"><span>Request a quote</span><svg class="i" aria-hidden="true"><use href="/icons.svg#arrow"></use></svg></a>
+      </div>
     </div>
   </div>
 </section>
 
-<section class="split" aria-label="Where we work">
-  <div class="panel">
-    <img src="/images/shop-bay-red-semi-1400.jpg" srcset="/images/shop-bay-red-semi-800.jpg 800w, /images/shop-bay-red-semi-1400.jpg 1400w" sizes="(max-width: 1120px) 100vw, 50vw" alt="A red semi truck parked inside a bright repair shop bay" loading="lazy">
-    <div class="panel-body">
-      <h2>In our bays</h2>
-      <p>Bring it to exit 16. Open weekdays till 6, Saturdays by appointment.</p>
-      <ul class="chips"><li>PM &amp; oil service</li><li>Brakes &amp; S-cams</li><li>Engine work</li><li>DOT inspections</li><li>Tires &amp; parts</li></ul>
-    </div>
-  </div>
-  <div class="panel">
-    <img src="/images/night-trucks-1400.jpg" srcset="/images/night-trucks-800.jpg 800w, /images/night-trucks-1400.jpg 1400w" sizes="(max-width: 1120px) 100vw, 50vw" alt="Semi trucks with their marker lights glowing at night" loading="lazy">
-    <div class="panel-body">
-      <h2 class="amber">On the road</h2>
-      <p>Broke down around Portland, Vancouver or Salem? We come to you.</p>
-      <ul class="chips"><li>Brakes &amp; axles</li><li>Engines &amp; transmissions</li><li>Trailer repair</li><li>Flats</li><li>Jump starts &amp; lockouts</li><li>Fuel delivery</li></ul>
-    </div>
+<section class="rail" aria-label="Shop details">
+  <div class="wrap rail-in">
+    <div class="rail-item"><svg class="i" aria-hidden="true"><use href="/icons.svg#clock"></use></svg><p><strong data-status>Mon to Fri, 8 AM to 6 PM</strong><span>Saturdays by appointment</span></p></div>
+    <div class="rail-item"><svg class="i" aria-hidden="true"><use href="/icons.svg#pin"></use></svg><p><strong>23605 NE Halsey St, Suite C</strong><span>Behind the Best Western</span></p></div>
+    <a class="rail-item" href="https://www.google.com/maps/search/?api=1&amp;query=Bridgetown+Industries+23605+NE+Halsey+St+Wood+Village+OR" target="_blank" rel="noopener"><svg class="i i-fill" aria-hidden="true"><use href="/icons.svg#star"></use></svg><p><strong>4.3 stars on Google</strong><span>48 reviews</span></p></a>
+    <div class="rail-item" data-when="pricing"><svg class="i" aria-hidden="true"><use href="/icons.svg#receipt"></use></svg><p><strong>$110 an hour</strong><span>Posted labor rate</span></p></div>
   </div>
 </section>
 
-<section class="deal" id="deal" data-when="promise">
+<section class="repairs" id="repairs" aria-labelledby="repairs-h">
   <div class="wrap">
-    <div class="deal-left">
-      <div data-when="pricing">
-        <p class="price">$110</p>
-        <p class="price-sub">an hour. Posted, not guessed.</p>
-        <p class="price-note">Road calls and bigger jobs get a written quote before we start.</p>
-      </div>
-      <p class="no-surprises" data-when="no-pricing">No surprises.</p>
+    <div class="sec-head">
+      <h2 id="repairs-h">What we repair</h2>
+      <p>We work on International, Freightliner, Mack, Western Star, Kenworth, Volvo and Peterbilt trucks, plus the trailers behind them.</p>
     </div>
-    <ul class="deal-right">
-      <li>You see it first. Photos of the problem, texted to you.</li>
-      <li>Nothing gets fixed until you say yes.</li>
-      <li>A real ready time. If it slips, you get a text.</li>
+
+    <article class="job">
+      <div class="job-name">
+        <h3>Engines &amp; drivetrain</h3>
+        <p class="where"><span class="tag">In the shop</span><span class="tag tag-road">Road calls</span></p>
+      </div>
+      <ul class="job-list"><li>Diagnostics</li><li>Head gaskets</li><li>Turbos and exhaust manifolds</li><li>DD13 and DD15 oil coolers</li><li>Transmissions</li><li>Differentials</li></ul>
+      <figure class="job-photo"><img src="https://images.unsplash.com/photo-1793730962883-e3ba8529db8d?auto=format&amp;fit=crop&amp;w=900&amp;h=640&amp;q=70" srcset="https://images.unsplash.com/photo-1793730962883-e3ba8529db8d?auto=format&amp;fit=crop&amp;w=600&amp;h=427&amp;q=70 600w, https://images.unsplash.com/photo-1793730962883-e3ba8529db8d?auto=format&amp;fit=crop&amp;w=900&amp;h=640&amp;q=70 900w" sizes="(max-width: 860px) 100vw, 30vw" width="900" height="640" alt="A truck hood tilted open over a red Cummins diesel engine" loading="lazy"></figure>
+    </article>
+
+    <article class="job">
+      <div class="job-name">
+        <h3>Brakes &amp; suspension</h3>
+        <p class="where"><span class="tag">In the shop</span><span class="tag tag-road">Road calls</span></p>
+      </div>
+      <ul class="job-list"><li>Brakes and S-cams</li><li>Slack adjusters</li><li>Axles</li><li>Suspension and bushings</li><li>Lights and A/C</li></ul>
+      <figure class="job-photo"><img src="https://images.unsplash.com/photo-1615906655593-ad0386982a0f?auto=format&amp;fit=crop&amp;w=900&amp;h=640&amp;q=70" srcset="https://images.unsplash.com/photo-1615906655593-ad0386982a0f?auto=format&amp;fit=crop&amp;w=600&amp;h=427&amp;q=70 600w, https://images.unsplash.com/photo-1615906655593-ad0386982a0f?auto=format&amp;fit=crop&amp;w=900&amp;h=640&amp;q=70 900w" sizes="(max-width: 860px) 100vw, 30vw" width="900" height="640" alt="A mechanic in gloves and a headlamp working inside an engine bay" loading="lazy"></figure>
+    </article>
+
+    <article class="job">
+      <div class="job-name">
+        <h3>Trailers</h3>
+        <p class="where"><span class="tag">In the shop</span><span class="tag tag-road">Road calls</span></p>
+      </div>
+      <ul class="job-list"><li>Floors and walls</li><li>Curtains</li><li>Lights and wiring</li><li>Suspension and bushings</li><li>Full rebuilds</li></ul>
+      <figure class="job-photo"><img src="https://images.unsplash.com/photo-1455165814004-1126a7199f9b?auto=format&amp;fit=crop&amp;w=900&amp;h=640&amp;q=70" srcset="https://images.unsplash.com/photo-1455165814004-1126a7199f9b?auto=format&amp;fit=crop&amp;w=600&amp;h=427&amp;q=70 600w, https://images.unsplash.com/photo-1455165814004-1126a7199f9b?auto=format&amp;fit=crop&amp;w=900&amp;h=640&amp;q=70 900w" sizes="(max-width: 860px) 100vw, 30vw" width="900" height="640" alt="A welder in a helmet and gloves throwing blue sparks" loading="lazy"></figure>
+    </article>
+
+    <article class="job">
+      <div class="job-name">
+        <h3>Tires, DOT &amp; parts</h3>
+        <p class="where"><span class="tag">In the shop</span><span class="tag tag-road">Flats on the road</span></p>
+      </div>
+      <ul class="job-list"><li>New and used truck and trailer tires</li><li>Annual DOT inspections</li><li>PM and oil service</li><li>Parts installed, ordered or shipped</li></ul>
+      <figure class="job-photo"><img src="https://images.unsplash.com/photo-1645445522156-9ac06bc7a767?auto=format&amp;fit=crop&amp;w=900&amp;h=640&amp;q=70" srcset="https://images.unsplash.com/photo-1645445522156-9ac06bc7a767?auto=format&amp;fit=crop&amp;w=600&amp;h=427&amp;q=70 600w, https://images.unsplash.com/photo-1645445522156-9ac06bc7a767?auto=format&amp;fit=crop&amp;w=900&amp;h=640&amp;q=70 900w" sizes="(max-width: 860px) 100vw, 30vw" width="900" height="640" alt="Gloved hands working on a tire in a garage" loading="lazy"></figure>
+    </article>
+  </div>
+</section>
+
+<section class="makes" aria-labelledby="makes-h">
+  <div class="wrap makes-in">
+    <h2 id="makes-h">Makes we service</h2>
+    <ul><li>International</li><li>Freightliner</li><li>Mack</li><li>Western Star</li><li>Kenworth</li><li>Volvo</li><li>Peterbilt</li></ul>
+  </div>
+</section>
+
+<section class="road" id="road" aria-labelledby="road-h">
+  <div class="road-photo">
+    <img src="https://images.unsplash.com/photo-1720811559395-3ed8d1b16649?auto=format&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=.37&amp;fp-y=.64&amp;fp-z=1.5&amp;w=1400&amp;h=1100&amp;q=70" srcset="https://images.unsplash.com/photo-1720811559395-3ed8d1b16649?auto=format&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=.37&amp;fp-y=.64&amp;fp-z=1.5&amp;w=800&amp;h=630&amp;q=70 800w, https://images.unsplash.com/photo-1720811559395-3ed8d1b16649?auto=format&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=.37&amp;fp-y=.64&amp;fp-z=1.5&amp;w=1400&amp;h=1100&amp;q=70 1400w" sizes="(max-width: 920px) 100vw, 50vw" width="1400" height="1100" alt="A red semi pulling a dry van down a two-lane highway" loading="lazy">
+  </div>
+  <div class="road-text">
+    <h2 id="road-h">Broke down out there?</h2>
+    <p>Call and we'll come to you around Portland, Vancouver and Salem.</p>
+    <ul class="road-list">
+      <li><svg class="i" aria-hidden="true"><use href="/icons.svg#tool"></use></svg>Brakes and axles</li>
+      <li><svg class="i" aria-hidden="true"><use href="/icons.svg#engine"></use></svg>Engines and transmissions</li>
+      <li><svg class="i" aria-hidden="true"><use href="/icons.svg#truck"></use></svg>Trailer repair</li>
+      <li><svg class="i" aria-hidden="true"><use href="/icons.svg#wheel"></use></svg>Flats</li>
+      <li><svg class="i" aria-hidden="true"><use href="/icons.svg#key"></use></svg>Jump starts and lockouts</li>
+      <li><svg class="i" aria-hidden="true"><use href="/icons.svg#fuel"></use></svg>Fuel delivery</li>
     </ul>
+    <p class="road-hours">Road-call hours: <span class="tbd">[from Daniel]</span></p>
+    <a class="btn btn-white" href="tel:+15036769554"><svg class="i" aria-hidden="true"><use href="/icons.svg#phone"></use></svg>Call&nbsp;(503)&nbsp;676&#8209;9554</a>
   </div>
 </section>
 
-<section class="fix" id="fix">
+<section class="process" id="process" aria-labelledby="process-h">
   <div class="wrap">
-    <div class="fix-left">
-      <h2>What we fix</h2>
-      <p class="fix-brands">International, Freightliner, Mack, Western Star, Kenworth, Volvo and Peterbilt.</p>
-      <div class="tabs" role="tablist" aria-label="Types of work">
-        <button class="tab" role="tab" id="tab-0" aria-selected="true" aria-controls="jobs-0">Engine &amp; drivetrain<span class="arrow" aria-hidden="true">→</span></button>
-        <button class="tab" role="tab" id="tab-1" aria-selected="false" aria-controls="jobs-1" tabindex="-1">Brakes &amp; suspension<span class="arrow" aria-hidden="true">→</span></button>
-        <button class="tab" role="tab" id="tab-2" aria-selected="false" aria-controls="jobs-2" tabindex="-1">Trailers<span class="arrow" aria-hidden="true">→</span></button>
-        <button class="tab" role="tab" id="tab-3" aria-selected="false" aria-controls="jobs-3" tabindex="-1">Tires, DOT &amp; parts<span class="arrow" aria-hidden="true">→</span></button>
-      </div>
+    <div class="sec-head" data-when="promise">
+      <h2 id="process-h">No repair without your OK</h2>
+      <p>Once we know what's wrong, you get photos and a written price by text. We start when you reply yes, and if the ready time moves, we text you.</p>
     </div>
-    <div class="fix-stage">
-      <img class="on" data-shot="0" src="/images/engine-open-green-1400.jpg" srcset="/images/engine-open-green-800.jpg 800w, /images/engine-open-green-1400.jpg 1400w" sizes="(max-width: 900px) 100vw, 60vw" alt="A green semi truck with its hood tilted open, showing the engine" loading="lazy">
-      <img data-shot="1" src="/images/gloved-hands-1200.jpg" srcset="/images/gloved-hands-600.jpg 600w, /images/gloved-hands-1200.jpg 1200w" sizes="(max-width: 900px) 100vw, 60vw" alt="A mechanic's gloved hands working on a truck part" loading="lazy">
-      <img data-shot="2" src="/images/mechanic-jacking-trailer-1400.jpg" srcset="/images/mechanic-jacking-trailer-800.jpg 800w, /images/mechanic-jacking-trailer-1400.jpg 1400w" sizes="(max-width: 900px) 100vw, 60vw" alt="A mechanic jacking up a flatbed trailer in a shop" loading="lazy">
-      <img data-shot="3" src="/images/shop-bay-red-semi-1400.jpg" srcset="/images/shop-bay-red-semi-800.jpg 800w, /images/shop-bay-red-semi-1400.jpg 1400w" sizes="(max-width: 900px) 100vw, 60vw" alt="A red semi truck in a repair shop bay" loading="lazy">
-      <ul class="jobs" id="jobs-0" role="tabpanel" aria-labelledby="tab-0"><li>Diagnostics</li><li>Head gaskets</li><li>Turbos &amp; exhaust manifolds</li><li>DD13 &amp; DD15 oil coolers</li><li>Transmissions</li><li>Differentials</li></ul>
-      <ul class="jobs" id="jobs-1" role="tabpanel" aria-labelledby="tab-1" hidden><li>Brakes &amp; S-cams</li><li>Slack adjusters</li><li>Suspension</li><li>Bushings</li><li>Lights &amp; A/C</li></ul>
-      <ul class="jobs" id="jobs-2" role="tabpanel" aria-labelledby="tab-2" hidden><li>Floors &amp; walls</li><li>Curtains</li><li>Lights &amp; wiring</li><li>Suspension &amp; bushings</li><li>Full rebuilds</li></ul>
-      <ul class="jobs" id="jobs-3" role="tabpanel" aria-labelledby="tab-3" hidden><li>New &amp; used truck and trailer tires</li><li>Annual DOT inspections</li><li>PM &amp; oil service</li><li>Parts installed, ordered or shipped</li></ul>
-    </div>
+    <ol class="track" data-when="promise">
+      <li class="track-step"><span class="track-dot"><svg class="i" aria-hidden="true"><use href="/icons.svg#truck"></use></svg></span><h3>Checked in</h3><p>At our bays or out on the road</p></li>
+      <li class="track-step"><span class="track-dot"><svg class="i" aria-hidden="true"><use href="/icons.svg#camera"></use></svg></span><h3>Photos and price</h3><p>Sent to your phone by text</p></li>
+      <li class="track-step is-you"><span class="track-dot"><svg class="i" aria-hidden="true"><use href="/icons.svg#message"></use></svg></span><h3>You reply yes</h3><p>Nothing starts before this</p></li>
+      <li class="track-step"><span class="track-dot"><svg class="i" aria-hidden="true"><use href="/icons.svg#check"></use></svg></span><h3>Fixed and ready</h3><p>We text you if the ready time changes</p></li>
+    </ol>
+    <p class="rate-line" data-when="pricing"><span class="rate-big">$110<small>/hr</small></span><span>Our labor rate, posted. Road calls and bigger jobs get a written quote before any work starts.</span></p>
   </div>
 </section>
 
-<section class="review" aria-label="What drivers say">
-  <img src="/images/mechanic-jacking-trailer-1400.jpg" srcset="/images/mechanic-jacking-trailer-800.jpg 800w, /images/mechanic-jacking-trailer-1400.jpg 1400w" sizes="100vw" alt="" loading="lazy">
-  <div class="wrap">
-    <figure>
-      <svg width="164" height="28" viewBox="0 0 164 28" role="img" aria-label="Rated 4.3 out of 5"><g fill="#FFB81C"><path d="M14 1l3.9 8.3 9.1 1.1-6.7 6.3 1.8 9L14 21.3 5.9 25.7l1.8-9L1 10.4l9.1-1.1z"/><path transform="translate(34 0)" d="M14 1l3.9 8.3 9.1 1.1-6.7 6.3 1.8 9L14 21.3 5.9 25.7l1.8-9L1 10.4l9.1-1.1z"/><path transform="translate(68 0)" d="M14 1l3.9 8.3 9.1 1.1-6.7 6.3 1.8 9L14 21.3 5.9 25.7l1.8-9L1 10.4l9.1-1.1z"/><path transform="translate(102 0)" d="M14 1l3.9 8.3 9.1 1.1-6.7 6.3 1.8 9L14 21.3 5.9 25.7l1.8-9L1 10.4l9.1-1.1z"/></g><path transform="translate(136 0)" d="M14 1l3.9 8.3 9.1 1.1-6.7 6.3 1.8 9L14 21.3 5.9 25.7l1.8-9L1 10.4l9.1-1.1z" fill="none" stroke="#FFB81C" stroke-width="1.6"/></svg>
-      <blockquote>“Transparent about pricing — no hidden fees, just honest work at a good price.”</blockquote>
-      <figcaption>Ali Z., Google review</figcaption>
+<section class="review" aria-labelledby="review-h">
+  <div class="wrap review-in">
+    <div class="review-score">
+      <h2 id="review-h">What drivers say</h2>
+      <p class="score"><span>4.3</span><span class="stars" role="img" aria-label="4.3 out of 5 stars"><svg class="i i-fill" aria-hidden="true"><use href="/icons.svg#star"></use></svg><svg class="i i-fill" aria-hidden="true"><use href="/icons.svg#star"></use></svg><svg class="i i-fill" aria-hidden="true"><use href="/icons.svg#star"></use></svg><svg class="i i-fill" aria-hidden="true"><use href="/icons.svg#star"></use></svg><svg class="i i-fill dim" aria-hidden="true"><use href="/icons.svg#star"></use></svg></span></p>
+      <p class="score-note">48 reviews on Google</p>
+      <a class="link-out" href="https://www.google.com/maps/search/?api=1&amp;query=Bridgetown+Industries+23605+NE+Halsey+St+Wood+Village+OR" target="_blank" rel="noopener">Read them on Google<svg class="i" aria-hidden="true"><use href="/icons.svg#out"></use></svg></a>
+    </div>
+    <figure class="review-quote">
+      <blockquote><p>"Bridgetown Industries did a great job on my truck. They checked my tires and replaced the hub seal and brakes. The staff was friendly and transparent about pricing — no hidden fees, just honest work at a good price."</p></blockquote>
+      <figcaption>Ali Z. · Google review</figcaption>
     </figure>
-    <div class="rating">
-      <p class="big">4.3</p>
-      <p>on Google from 48 reviews</p>
-      <a href="https://www.google.com/maps/search/?api=1&amp;query=Bridgetown+Industries+23605+NE+Halsey+St+Wood+Village+OR" target="_blank" rel="noopener">Read them on Google</a>
-    </div>
   </div>
 </section>
 
-<section class="find" id="find">
-  <div class="wrap">
-    <div class="find-left">
-      <h2>Exit 16.<br><span class="amber">Suite C.</span></h2>
-      <p>Take I-84 to exit 16 in Wood Village. We're behind the Best Western at 23605 NE Halsey St. Pull around to Suite C; the sign is on the door.</p>
-      <dl class="hours">
-        <dt>Mon–Fri</dt><dd>8 AM – 6 PM</dd>
-        <dt>Saturday</dt><dd>By appointment</dd>
-        <dt>Sunday</dt><dd>Closed</dd>
-        <dt>Road calls</dt><dd class="amber">[hours from Daniel]</dd>
+<section class="shop" id="shop" aria-labelledby="shop-h">
+  <div class="wrap shop-in">
+    <figure class="shop-photo"><img src="https://images.unsplash.com/photo-1540476547779-348beb642680?auto=format&amp;fit=crop&amp;w=1100&amp;h=1300&amp;q=70" srcset="https://images.unsplash.com/photo-1540476547779-348beb642680?auto=format&amp;fit=crop&amp;w=700&amp;h=827&amp;q=70 700w, https://images.unsplash.com/photo-1540476547779-348beb642680?auto=format&amp;fit=crop&amp;w=1100&amp;h=1300&amp;q=70 1100w" sizes="(max-width: 860px) 100vw, 45vw" width="1100" height="1300" alt="Two workers in hard hats at an open bay door" loading="lazy"></figure>
+    <div class="shop-text">
+      <p class="kicker">Since 2014</p>
+      <h2 id="shop-h">The shop at exit 16</h2>
+      <p>Bridgetown Industries has repaired heavy trucks and trailers since 2014. Owner Daniel Korotkikh expects every customer to be treated with respect.</p>
+      <dl class="facts">
+        <div><dt>Address</dt><dd>23605 NE Halsey St, Suite C<br>Wood Village, OR 97060</dd></div>
+        <div><dt>Getting here</dt><dd>Take I-84 to exit 16. We're behind the Best Western; pull around to Suite C. The sign is on the door.</dd></div>
+        <div><dt>Weekdays</dt><dd>8 AM to 6 PM</dd></div>
+        <div><dt>Saturday</dt><dd>By appointment</dd></div>
+        <div><dt>Sunday</dt><dd>Closed</dd></div>
       </dl>
-      <div class="btn-row">
-        <a class="btn btn-solid" href="https://www.google.com/maps/dir/?api=1&amp;destination=23605+NE+Halsey+St+Suite+C+Wood+Village+OR+97060" target="_blank" rel="noopener">Open in Google Maps</a>
-        <a class="btn btn-ghost" href="tel:+15036769554">(503) 676-9554</a>
+      <div class="btns">
+        <a class="btn btn-blue" href="https://www.google.com/maps/dir/?api=1&amp;destination=23605+NE+Halsey+St+Suite+C+Wood+Village+OR+97060" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="/icons.svg#nav"></use></svg>Directions</a>
+        <a class="btn btn-ghost" href="tel:+15036769554">(503)&nbsp;676&#8209;9554</a>
       </div>
-    </div>
-    <div class="map">
-      <svg viewBox="0 0 680 480" role="img" aria-label="Sketch map: I-84 along the Columbia River with Bridgetown Industries marked at exit 16 in Wood Village">
-        <rect width="680" height="480" fill="#121214"/>
-        <path d="M0,40 C160,20 330,70 680,50 L680,130 C330,150 160,100 0,120 Z" fill="#17303D"/>
-        <path d="M600,480 C590,380 585,260 580,135" fill="none" stroke="#17303D" stroke-width="8"/>
-        <path d="M0,226 C200,218 420,206 680,196" fill="none" stroke="#3A2C06" stroke-width="18" stroke-linecap="round"/>
-        <path d="M0,226 C200,218 420,206 680,196" fill="none" stroke="#FFB81C" stroke-width="8" stroke-linecap="round"/>
-        <path d="M60,318 C240,314 440,310 680,302" fill="none" stroke="#3A3A3E" stroke-width="4"/>
-        <path d="M400,210 L400,312" fill="none" stroke="#3A3A3E" stroke-width="4"/>
-        <rect x="414" y="160" width="84" height="30" rx="4" fill="#F4F1EA"/>
-        <text x="456" y="181" text-anchor="middle" font-family="Big Shoulders Display, sans-serif" font-weight="900" font-size="18" fill="#0B0B0C">EXIT 16</text>
-        <text x="40" y="214" font-family="Big Shoulders Display, sans-serif" font-weight="800" font-size="20" fill="#8E8A82">I-84</text>
-        <text x="240" y="92" font-family="Hanken Grotesk, sans-serif" font-style="italic" font-size="15" fill="#5C8FA8">Columbia River</text>
-        <text x="70" y="344" font-family="Hanken Grotesk, sans-serif" font-size="13" font-weight="600" fill="#8E8A82">NE Halsey St</text>
-        <text x="520" y="250" font-family="Hanken Grotesk, sans-serif" font-size="12" font-weight="700" letter-spacing="2" fill="#8E8A82">TROUTDALE</text>
-        <text x="150" y="270" font-family="Hanken Grotesk, sans-serif" font-size="12" font-weight="700" letter-spacing="2" fill="#8E8A82">FAIRVIEW</text>
-        <circle cx="400" cy="316" r="14" fill="#FFB81C" stroke="#0B0B0C" stroke-width="4"/>
-        <rect x="422" y="326" width="220" height="44" rx="6" fill="#F4F1EA"/>
-        <text x="436" y="346" font-family="Hanken Grotesk, sans-serif" font-weight="700" font-size="15" fill="#0B0B0C">Bridgetown Industries</text>
-        <text x="436" y="363" font-family="Hanken Grotesk, sans-serif" font-size="13" fill="#3D3B36">Suite C · Wood Village</text>
-        <text x="668" y="468" text-anchor="end" font-family="Hanken Grotesk, sans-serif" font-size="11" fill="#6E6A62">Sketch, not to scale</text>
-      </svg>
     </div>
   </div>
 </section>
 
-<section class="quote" id="quote">
-  <div class="quote-photo"><img src="/images/gloved-hands-1200.jpg" srcset="/images/gloved-hands-600.jpg 600w, /images/gloved-hands-1200.jpg 1200w" sizes="(max-width: 900px) 100vw, 45vw" alt="A mechanic's gloved hands on a heavy truck part" loading="lazy"></div>
-  <div class="quote-body">
-    <h2>Get a quote</h2>
-    <p>Tell us where the truck is and what it's doing. We call or text back during shop hours. Down right now? <a href="tel:+15036769554"><strong>Call (503) 676-9554</strong></a>.</p>
-    <form class="form" id="quote-form" novalidate>
-      <label class="full">Where is the truck?<input type="text" name="location" placeholder="Our lot, your yard, or a mile marker"></label>
-      <label>Name<input type="text" name="name" autocomplete="name"></label>
-      <label>Phone for texts<input type="tel" name="phone" autocomplete="tel"></label>
-      <label>Unit # or VIN<input type="text" name="unit"></label>
-      <label>Year, make, model<input type="text" name="vehicle"></label>
-      <label class="full">What is it doing?<textarea name="problem" rows="3"></textarea></label>
-      <label class="full">Photos (optional)<input class="file" type="file" name="photos" accept="image/*" multiple></label>
-      <div class="form-foot">
-        <label class="check"><input type="checkbox" name="texts" checked>Text me updates</label>
-        <button class="btn btn-solid" type="submit">Send to the shop</button>
+<section class="quote" id="quote" aria-labelledby="quote-h">
+  <div class="wrap quote-in">
+    <div class="quote-text">
+      <h2 id="quote-h">Request a quote</h2>
+      <p>We reply by call or text during shop hours. If the truck is down right now, call <a href="tel:+15036769554">(503)&nbsp;676&#8209;9554</a> instead.</p>
+    </div>
+    <form class="qform" id="quote-form" novalidate>
+      <fieldset class="where-pick">
+        <legend>Where's the truck?</legend>
+        <label class="pick"><input type="radio" name="where" value="shop" checked><span><svg class="i" aria-hidden="true"><use href="/icons.svg#pin"></use></svg>Bringing it to the shop</span></label>
+        <label class="pick"><input type="radio" name="where" value="road"><span><svg class="i" aria-hidden="true"><use href="/icons.svg#road"></use></svg>Stuck on the road</span></label>
+      </fieldset>
+      <label class="fld fld-road"><span>Location or mile marker</span><input type="text" name="location" placeholder="e.g. I-84 eastbound near Troutdale"></label>
+      <label class="fld"><span>Your name</span><input type="text" name="name" autocomplete="name"></label>
+      <label class="fld"><span>Cell number</span><input type="tel" name="phone" autocomplete="tel"></label>
+      <label class="fld"><span>Truck or trailer (year, make, model)</span><input type="text" name="vehicle"></label>
+      <label class="fld"><span>Unit # or VIN</span><input type="text" name="unit"></label>
+      <label class="fld fld-wide"><span>What's going on?</span><textarea name="problem" rows="4"></textarea></label>
+      <div class="qform-foot">
+        <button class="btn btn-white" type="submit">Send request<svg class="i" aria-hidden="true"><use href="/icons.svg#arrow"></use></svg></button>
+        <p class="form-note" role="status" hidden>This is a design mockup, so the form isn't connected yet. Nothing was sent.</p>
       </div>
-      <p class="form-note" id="form-note" role="status" hidden>This is a design mockup, so the form isn't connected yet. Nothing was sent.</p>
     </form>
   </div>
 </section>
 
-<footer class="footer">
-  <img class="footer-gear" src="/logo/bridgetown-mark-light.svg" alt="" aria-hidden="true">
-  <div class="wrap">
-    <a class="brand" href="#top"><img src="/logo/bridgetown-logo-light.svg" alt="Bridgetown Industries" width="234" height="64"></a>
-    <div class="footer-info">
-      <span>23605 NE Halsey St, Suite C, Wood Village, OR 97060</span>
-      <a href="tel:+15036769554">(503) 676-9554</a>
-      <span>Mon–Fri 8–6 · Sat by appointment</span>
-      <span>© 2026 Bridgetown Industries</span>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <a class="logo foot-logo" href="#main" aria-label="Bridgetown Industries, back to top"><img class="logo-mark" src="/logo/bridgetown-mark-light.svg" alt="" width="71" height="71"><img class="logo-word" src="/logo/bridgetown-wordmark-light.svg" alt="" width="189" height="71"></a>
+    <div class="foot-cols">
+      <p>23605 NE Halsey St, Suite C<br>Wood Village, OR 97060</p>
+      <p>Mon to Fri, 8 AM to 6 PM<br>Saturday by appointment</p>
+      <p><a href="tel:+15036769554">(503)&nbsp;676&#8209;9554</a></p>
     </div>
   </div>
+  <div class="wrap foot-bottom">
+    <p>© 2026 Bridgetown Industries</p>
+    <p>Stand-in photos from Unsplash</p>
+  </div>
+  <a class="fab" href="tel:+15036769554" aria-label="Call Bridgetown Industries at (503) 676-9554"><svg class="i" aria-hidden="true"><use href="/icons.svg#phone"></use></svg></a>
 </footer>
 
-<aside class="review-bar" aria-label="Mockup review controls" id="review-bar" data-open="true">
-  <button type="button" class="rb-toggle" id="rb-toggle" aria-expanded="true" aria-controls="rb-body">Mockup</button>
+<aside class="review-bar" aria-label="Mockup review controls" id="review-bar" data-open="false">
+  <button type="button" class="rb-toggle" id="rb-toggle" aria-expanded="false" aria-controls="rb-body">Mockup</button>
   <div class="rb-body" id="rb-body">
-    <label><input type="checkbox" id="sw-pricing" checked> Show posted rate</label>
-    <label><input type="checkbox" id="sw-promise" checked> Show text-first promise</label>
+    <label><input type="checkbox" id="sw-pricing" checked> Posted rate</label>
+    <label><input type="checkbox" id="sw-promise" checked> OK-first promise</label>
   </div>
 </aside>
 
