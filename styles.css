@@ -59,7 +59,29 @@ h2 { font: 800 clamp(44px, 6vw, 88px)/.88 var(--display); text-transform: upperc
 /* Header */
 .hdr { position: sticky; top: 0; z-index: 50; background: var(--white); border-bottom: 1px solid var(--line); }
 .hdr-in { display: flex; align-items: center; gap: 28px; min-height: 76px; }
-.logo img { width: 160px; height: auto; }
+.logo { display: flex; align-items: center; text-decoration: none; }
+.logo-mark { width: 44px; height: 44px; transform-origin: 50% 50%; }
+.logo-word { width: auto; height: 44px; }
+/* The gear-and-wrench mark cranks like a wrench: once on load, again on hover. */
+.logo-mark.turn-in { animation: crank 1.5s cubic-bezier(.34, .02, .2, 1) .9s 1 both; }
+.logo-mark.turn { animation: crank-again 1.1s cubic-bezier(.34, .02, .2, 1) 1 both; }
+@keyframes crank {
+  0% { transform: rotate(0); }
+  16% { transform: rotate(-24deg); }
+  30% { transform: rotate(42deg); }
+  37% { transform: rotate(36deg); }
+  50% { transform: rotate(-18deg); }
+  64% { transform: rotate(44deg); }
+  71% { transform: rotate(38deg); }
+  100% { transform: rotate(0); }
+}
+@keyframes crank-again {
+  0% { transform: rotate(0); }
+  22% { transform: rotate(-24deg); }
+  46% { transform: rotate(42deg); }
+  56% { transform: rotate(36deg); }
+  100% { transform: rotate(0); }
+}
 .menu { display: flex; gap: 26px; margin-left: 12px; font-weight: 600; font-size: 16px; }
 .menu a { text-decoration: none; padding: 6px 0; border-bottom: 2px solid transparent; transition: border-color .2s ease; }
 .menu a:hover { border-bottom-color: var(--blue); }
@@ -221,7 +243,8 @@ html[data-promise="off"] .rate-line { margin-top: 0; border-top: 0; padding-top:
 /* Footer */
 .foot { background: var(--ink); color: #A9B0BC; font-size: 15px; border-top: 1px solid var(--line-dark); }
 .foot-in { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-start; gap: 32px 48px; padding-top: 56px; padding-bottom: 40px; }
-.foot-logo { width: clamp(200px, 22vw, 260px); height: auto; }
+.foot-logo .logo-mark { width: 64px; height: 64px; }
+.foot-logo .logo-word { height: 64px; }
 .foot-cols { display: flex; flex-wrap: wrap; gap: 24px 56px; line-height: 1.6; }
 .foot a { color: var(--white); font-weight: 700; }
 .foot-bottom { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 24px; padding-top: 20px; padding-bottom: 28px; border-top: 1px solid var(--line-dark); font-size: 13px; }
@@ -250,6 +273,7 @@ html[data-pricing="off"][data-promise="off"] .process { display: none !important
   .js .rv { opacity: 1; transform: none; transition: none; }
   .js .hero h1 .line > span { transform: none; animation: none; }
   .job:hover .job-photo img { transform: none; }
+  .logo-mark.turn-in, .logo-mark.turn { animation: none; }
 }
 
 /* Responsive */
@@ -281,7 +305,8 @@ html[data-pricing="off"][data-promise="off"] .process { display: none !important
 @media (max-width: 700px) {
   body { font-size: 17px; }
   .hdr-in { min-height: 66px; gap: 14px; }
-  .logo img { width: 138px; }
+  .logo-mark { width: 38px; height: 38px; }
+  .logo-word { height: 38px; }
   .hdr-phone { display: none; }
   .hero { min-height: 92svh; }
   .hero-in { padding-top: 110px; padding-bottom: 24px; }

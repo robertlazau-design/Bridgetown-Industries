@@ -33,6 +33,7 @@ The older stock photos in `images/` belong to Mockup D and aren't used by this p
 ## Assets
 
 - `logo/`: the Bridgetown logo, traced to SVG from the image on bridgetownindustries.com (`bridgetown-logo-original.png` is that image). Swap in the original artwork file when we get it.
+- The header and footer use the gear mark and the wordmark as two files (`bridgetown-mark*.svg`, `bridgetown-wordmark*.svg`) so the mark can crank like a wrench: once after the page loads and again on hover or keyboard focus. It stays still for people who turn on reduced motion.
 - `og-image.jpg`: the link preview card.
 
 ## Facts on the page

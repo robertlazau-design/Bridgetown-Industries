@@ -49,6 +49,21 @@
     document.querySelectorAll('[data-status-dot]').forEach(function (el) { el.classList.toggle('closed', !open); });
   } catch (e) { /* static hours stay */ }
 
+  // The logo's gear-and-wrench mark cranks like a wrench: once after the page loads, again on hover or focus.
+  var still = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  document.querySelectorAll('.logo').forEach(function (logo, n) {
+    var mark = logo.querySelector('.logo-mark');
+    if (!mark || still) return;
+    function turn(cls) {
+      if (mark.classList.contains('turn') || mark.classList.contains('turn-in')) return;
+      mark.classList.add(cls);
+    }
+    mark.addEventListener('animationend', function () { mark.classList.remove('turn', 'turn-in'); });
+    logo.addEventListener('mouseenter', function () { turn('turn'); });
+    logo.addEventListener('focus', function () { turn('turn'); });
+    if (n === 0) turn('turn-in');
+  });
+
   // Phone menu.
   var burger = document.querySelector('.burger');
   var menu = document.getElementById('menu');
