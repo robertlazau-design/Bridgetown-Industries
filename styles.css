@@ -309,6 +309,6 @@ html[data-pricing="off"][data-promise="off"] .process { display: none !important
   .qform-foot .btn { width: 100%; justify-content: space-between; }
   .fab { display: grid; place-items: center; position: fixed; right: 16px; bottom: calc(16px + env(safe-area-inset-bottom)); z-index: 55; width: 64px; height: 64px; border-radius: 50%; background: var(--blue); color: var(--white); box-shadow: 0 10px 28px rgba(14, 17, 22, .35); }
   .fab .i { width: 28px; height: 28px; }
-  .review-bar { bottom: calc(24px + env(safe-area-inset-bottom)); left: 12px; }
+  .review-bar { top: 76px; bottom: auto; left: 0; }
   .rb-body { flex-direction: column; gap: 6px; padding: 8px 12px; }
 }
