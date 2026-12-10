@@ -25,7 +25,7 @@ Stand-ins from Unsplash (Unsplash License), loaded straight from images.unsplash
 - Brakes and suspension: mechanic with a headlamp, by @stenrademaker
 - Trailers: welder, by @roblambertjr
 - Tires: hands on a tire, by @jimmynilssonmasth
-- Road calls: Freightliner on a country road, by @ftodne
+- Road calls: red semi on a highway, by @themrjaxon
 - The shop: workers at a bay door, by @andrewleu
 
 The older stock photos in `images/` belong to Mockup D and aren't used by this page.
