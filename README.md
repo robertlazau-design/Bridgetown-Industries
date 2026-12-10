@@ -4,6 +4,8 @@ A one-page design mockup of a new homepage for Bridgetown Industries (heavy truc
 
 This is Mockup F: cobalt, steel and concrete, big condensed type over full-bleed photos. It was designed from scratch after the owner said the first mockup looked AI-made.
 
+Color: navy ink #0B1020 and cobalt #1F3BD1 carry the structure on white and cool concrete #EDF0F6. One accent, signal orange #FF7A1A (hue 25°, a split-complement of cobalt's 231°), is kept to about 10% of the page and used only for actions and the things to notice: the quote and call buttons, the "You reply yes" step, star ratings and the phone button. Navy text on the orange is 7.3:1.
+
 - Plain HTML, CSS and a little JavaScript. No build step: Vercel serves the folder as is.
 - `noindex` everywhere (meta tag, `X-Robots-Tag` header and `robots.txt`) so the mockup never shows up in Google next to the real site.
 - The quote form is not connected. Pressing Send only shows a "mockup" note.
