@@ -1,14 +1,31 @@
 # Bridgetown Industries: website mockup
 
-A one-page design mockup of a new homepage for Bridgetown Industries (heavy truck and trailer repair, 23605 NE Halsey St, Suite C, Wood Village, OR). Built by Golden Boy Productions for review with the owner. Not the live site.
+A design mockup of a new website for Bridgetown Industries (heavy truck and trailer repair, 23605 NE Halsey St, Suite C, Wood Village, OR). Built by Golden Boy Productions for review with the owner. Not the live site.
 
-This is Mockup G, "the tool wall". Bridgetown stencils its name on the black boards its wrenches hang from, and on the mudflaps of trailers it fixes. The page is that wall: a stenciled board, eight wrenches, one per service. Take one down and its painted outline stays behind, the way a shadow board works.
+This is Mockup G, "the tool wall". Bridgetown stencils its name on the black boards its wrenches hang from, and on the mudflaps of trailers it fixes. The site is that wall: a stenciled board, eight wrenches, one per service. Take one down and its painted outline stays behind, the way a shadow board works. Each wrench has its own page, and it travels with you when you open it (Chrome, Edge and Safari; other browsers just load the page).
 
-- Plain HTML, CSS and a little JavaScript. No build step: Vercel serves the folder as is.
+- Plain HTML, CSS and a little JavaScript. No build step: Vercel serves the folder as is. Every page shares `styles.css` and `script.js`.
 - `noindex` everywhere (meta tag, `X-Robots-Tag` header and `robots.txt`) so the mockup never shows up in Google next to the real site.
 - The estimate form is not connected. Pressing Send only shows a "mockup" note.
-- Every wrench has its own link: `#engines`, `#brakes`, `#trailers`, `#tires`, `#road-calls`, `#fleets`, `#dot`, `#parts`.
-- `?pricing=off` hides the $110/hr labor rate.
+- `?pricing=off` hides the labor rate on that page.
+
+## Pages
+
+| Page | File |
+| --- | --- |
+| Home (the wall) | `index.html` |
+| Engines | `engine-repair.html` |
+| Brakes | `brake-repair.html` |
+| Trailers | `trailer-repair.html` |
+| Tires | `truck-tires.html` |
+| Road calls | `roadside-repair.html` |
+| Fleets | `fleet-service.html` |
+| DOT checks | `dot-inspections.html` |
+| Parts | `truck-parts.html` |
+| The shop | `shop.html` |
+| Not found | `404.html` |
+
+The header, footer, estimate form and bottom rack are repeated in each file. Change one, change them all.
 
 ## Palette and type
 
@@ -18,24 +35,25 @@ This is Mockup G, "the tool wall". Bridgetown stencils its name on the black boa
 
 ## Photos
 
-All photos are the shop's own, from the gallery at bridgetownindustries.com, shown in black and white. They load straight from the old site's Squarespace image server.
+`stock/`: stand-ins from Unsplash (Unsplash License), saved in black and white, until we have real photos of the shop. None of them show Bridgetown, so they carry no captions, and the footer says they're stand-ins. Alt text describes what's in the picture. By @policromo, @orlandogp, @enginakyurt, @zanellelofty, @themrjaxon, @roblambertjr, @bhargavpanchal1986, @mavencostseg, @osarugue, @austin_7792, @josiahfarrow, @docvk03, @sijmen89, @loaldesign, @mitchel3uo, @ftodne, @jonathanborba, @npi and @heyquilia.
 
-**Before the old Squarespace plan is cancelled, get the original files from Daniel and move them into this repo.** They stop loading when that plan ends. Several are screenshots of Instagram posts, so originals will also look sharper.
-
-Customer names (PSE, Statewide, Redmond) and some plates are visible in the photos, as they are on the old site. Ask Daniel if that's still fine.
+A "recent jobs" page waits for real photos. Stock can't stand in for work the shop did.
 
 `wall/`: the wrench is a computer render made for this site. The wood grain, paint wear and wall texture are generated too.
 
-## Facts on the page
+## Facts on the pages
 
-Services, service area, free estimates, the DOT checklist and the owner's name come from bridgetownindustries.com (read Dec 22, 2026). Address, hours, labor rate and the Google rating (4.3 from 48 reviews) carry over from the previous mockup, checked on Google Maps on Dec 10, 2026. Reviews are short excerpts: Troy McGuire and Alex Sham from the old site's About page, Ali Z. from Google.
+- From bridgetownindustries.com (read Dec 22, 2026): services, service area, free estimates, free trailer inspections, the DOT checklist, hours, the $110 typical labor rate, Daniel and Anna's numbers and emails, the owner quote, and the Troy McGuire and Alex Sham reviews (short excerpts).
+- From Google Maps (checked Dec 10, 2026): 4.3 stars from 48 reviews, and Ali Z.'s review.
+- Federal rules, linked on the page: tread depth (49 CFR 393.75), yearly inspections (49 CFR 396.17) and the 14-month report (FMCSA safety planner).
+- "What you'd notice" lines on the engine and brake pages, and "Have this ready when you call", are general trade knowledge written by us. Daniel should read them before launch.
 
 Waiting on Daniel:
 
 - Road-call hours. The old site says 24 hours; the shop's posted hours are weekdays 8 to 6.
-- Whether to post the $110/hr rate.
+- Whether free trailer inspections are still offered.
 - The "no repair without your OK" promise from Mockup F is left out until he agrees to it.
 
 ## Leftovers
 
-`images/`, `icons.svg`, `vendor/` and the Sofia Sans fonts belong to Mockups D and F. This page doesn't use them.
+`images/`, `icons.svg`, `vendor/` and the Sofia Sans fonts belong to Mockups D and F. These pages don't use them.
