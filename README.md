@@ -1,41 +1,59 @@
 # Bridgetown Industries: website mockup
 
-A one-page design mockup of a new homepage for Bridgetown Industries (heavy truck and trailer repair, 23605 NE Halsey St, Suite C, Wood Village, OR). Built by Golden Boy Productions for review with the owner. Not the live site.
+A design mockup of a new website for Bridgetown Industries (heavy truck and trailer repair, 23605 NE Halsey St, Suite C, Wood Village, OR). Built by Golden Boy Productions for review with the owner. Not the live site.
 
-This is Mockup F: cobalt, steel and concrete, big condensed type over full-bleed photos. It was designed from scratch after the owner said the first mockup looked AI-made.
+This is Mockup G, "the tool wall". Bridgetown stencils its name on the black boards its wrenches hang from, and on the mudflaps of trailers it fixes. The site is that wall: a stenciled board, eight wrenches, one per service. Take one down and its painted outline stays behind, the way a shadow board works. Each wrench has its own page, and it travels with you when you open it (Chrome, Edge and Safari; other browsers just load the page).
 
-- Plain HTML, CSS and a little JavaScript. No build step: Vercel serves the folder as is.
+- Plain HTML, CSS and a little JavaScript. No build step: Vercel serves the folder as is. Every page shares `styles.css` and `script.js`.
 - `noindex` everywhere (meta tag, `X-Robots-Tag` header and `robots.txt`) so the mockup never shows up in Google next to the real site.
-- The quote form is not connected. Pressing Send only shows a "mockup" note.
-- A small "Mockup" button (bottom left) opens switches for the posted $110/hr rate and the OK-first promise. The same switches work in the link: `?pricing=off`, `?promise=off`, and `?bar=off` hides the button.
-- Phones get a round call button in the bottom right corner.
+- The estimate form is not connected. Pressing Send only shows a "mockup" note.
+- `?pricing=off` hides the labor rate on that page.
 
-## Open-source pieces
+## Pages
 
-- Type: Sofia Sans and Sofia Sans Extra Condensed, SIL Open Font License 1.1 (`fonts/OFL.txt`), self-hosted from Fontsource.
-- Icons: Tabler Icons, MIT (`vendor/TABLER-ICONS-LICENSE`), as one sprite in `icons.svg`.
-- Checks run before review: html-validate, axe-core, Lighthouse and linkinator.
+| Page | File |
+| --- | --- |
+| Home (the wall) | `index.html` |
+| Engines | `engine-repair.html` |
+| Brakes | `brake-repair.html` |
+| Trailers | `trailer-repair.html` |
+| Tires | `truck-tires.html` |
+| Road calls | `roadside-repair.html` |
+| Fleets | `fleet-service.html` |
+| DOT checks | `dot-inspections.html` |
+| Parts | `truck-parts.html` |
+| The shop | `shop.html` |
+| Not found | `404.html` |
+
+The header, footer, estimate form and bottom rack are repeated in each file. Change one, change them all.
+
+## Palette and type
+
+- Shop wall `#ECEDEE`, board black `#161617`, toolbox red `#D3221B`. Red is only for calling the shop, plus the trailer's tape and tail lights in the footer.
+- Bridgetown Stencil (`fonts/bridgetown-stencil.woff2`): our own cut of Archivo, with bridges placed to match the stencil on the shop's tool boards. Capitals, numbers and basic punctuation only.
+- Archivo for reading. Both are SIL Open Font License 1.1 (`fonts/ARCHIVO-OFL.txt`).
 
 ## Photos
 
-Stand-ins from Unsplash (Unsplash License), loaded straight from images.unsplash.com until we shoot the real shop, trucks and crew:
+`stock/`: stand-ins from Unsplash (Unsplash License), saved in black and white, until we have real photos of the shop. None of them show Bridgetown, so they carry no captions, and the footer says they're stand-ins. Alt text describes what's in the picture. By @policromo, @orlandogp, @enginakyurt, @zanellelofty, @themrjaxon, @roblambertjr, @bhargavpanchal1986, @mavencostseg, @osarugue, @austin_7792, @josiahfarrow, @docvk03, @sijmen89, @loaldesign, @mitchel3uo, @ftodne, @jonathanborba, @npi and @heyquilia.
 
-- Hero: blue Kenworth on a wet road, by @zetong
-- Engines: Cummins under an open hood, by @policromo
-- Brakes and suspension: mechanic with a headlamp, by @stenrademaker
-- Trailers: welder, by @roblambertjr
-- Tires: hands on a tire, by @jimmynilssonmasth
-- Road calls: red semi on a highway, by @themrjaxon
-- The shop: workers at a bay door, by @andrewleu
+A "recent jobs" page waits for real photos. Stock can't stand in for work the shop did.
 
-The older stock photos in `images/` belong to Mockup D and aren't used by this page.
+`wall/`: the wrench is a computer render made for this site. The wood grain, paint wear and wall texture are generated too.
 
-## Assets
+## Facts on the pages
 
-- `logo/`: the Bridgetown logo, traced to SVG from the image on bridgetownindustries.com (`bridgetown-logo-original.png` is that image). Swap in the original artwork file when we get it.
-- The header and footer use the gear mark and the wordmark as two files (`bridgetown-mark*.svg`, `bridgetown-wordmark*.svg`) so the mark can crank like a wrench: once after the page loads and again on hover or keyboard focus. It stays still for people who turn on reduced motion.
-- `og-image.jpg`: the link preview card.
+- From bridgetownindustries.com (read Dec 22, 2026): services, service area, free estimates, free trailer inspections, the DOT checklist, hours, the $110 typical labor rate, Daniel and Anna's numbers and emails, the owner quote, and the Troy McGuire and Alex Sham reviews (short excerpts).
+- From Google Maps (checked Dec 10, 2026): 4.3 stars from 48 reviews, and Ali Z.'s review.
+- Federal rules, linked on the page: tread depth (49 CFR 393.75), yearly inspections (49 CFR 396.17) and the 14-month report (FMCSA safety planner).
+- "What you'd notice" lines on the engine and brake pages, and "Have this ready when you call", are general trade knowledge written by us. Daniel should read them before launch.
 
-## Facts on the page
+Waiting on Daniel:
 
-Address, phone, hours, labor rate, makes, services and "since 2014" come from the current site and Google profile. The Google rating (4.3 from 48 reviews) and Ali Z.'s review were checked on Google Maps on Dec 10, 2026. Road-call hours are a placeholder until the owner confirms them.
+- Road-call hours. The old site says 24 hours; the shop's posted hours are weekdays 8 to 6.
+- Whether free trailer inspections are still offered.
+- The "no repair without your OK" promise from Mockup F is left out until he agrees to it.
+
+## Leftovers
+
+`images/`, `icons.svg`, `vendor/` and the Sofia Sans fonts belong to Mockups D and F. These pages don't use them.
