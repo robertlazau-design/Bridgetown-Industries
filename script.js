@@ -2,44 +2,16 @@
   var doc = document.documentElement;
   var qs = new URLSearchParams(location.search);
 
-  // Switches for things Daniel hasn't approved yet: ?pricing=off, ?promise=off, ?bar=off.
-  var flags = { pricing: qs.get('pricing') === 'off' ? 'off' : 'on', promise: qs.get('promise') === 'off' ? 'off' : 'on' };
-  var boxes = { pricing: document.getElementById('sw-pricing'), promise: document.getElementById('sw-promise') };
-  function paint() {
-    Object.keys(flags).forEach(function (k) {
-      doc.setAttribute('data-' + k, flags[k]);
-      if (boxes[k]) boxes[k].checked = flags[k] === 'on';
-    });
-  }
-  function syncUrl() {
-    var u = new URL(location.href);
-    Object.keys(flags).forEach(function (k) { if (flags[k] === 'off') u.searchParams.set(k, 'off'); else u.searchParams.delete(k); });
-    history.replaceState(null, '', u);
-  }
-  paint();
-  Object.keys(boxes).forEach(function (k) {
-    if (!boxes[k]) return;
-    boxes[k].addEventListener('change', function () { flags[k] = boxes[k].checked ? 'on' : 'off'; paint(); syncUrl(); });
-  });
-  var bar = document.getElementById('review-bar');
-  var barBtn = document.getElementById('rb-toggle');
-  if (bar && barBtn) {
-    if (qs.get('bar') === 'off') bar.hidden = true;
-    barBtn.addEventListener('click', function () {
-      var open = bar.getAttribute('data-open') !== 'true';
-      bar.setAttribute('data-open', open ? 'true' : 'false');
-      barBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
-    });
-  }
+  // Daniel hasn't said yes to posting his labor rate yet: ?pricing=off hides it.
+  if (qs.get('pricing') === 'off') doc.setAttribute('data-pricing', 'off');
 
   // Open or closed right now, on Pacific time.
   try {
     var now = new Intl.DateTimeFormat('en-US', { timeZone: 'America/Los_Angeles', weekday: 'short', hour: 'numeric', hourCycle: 'h23' }).formatToParts(new Date());
-    var day = now.filter(function (p) { return p.type === 'weekday'; })[0].value;
-    var hr = parseInt(now.filter(function (p) { return p.type === 'hour'; })[0].value, 10);
+    var get = function (t) { return now.filter(function (p) { return p.type === t; })[0].value; };
+    var day = get('weekday'), hr = parseInt(get('hour'), 10);
     var weekday = 'Mon Tue Wed Thu Fri'.indexOf(day) !== -1;
-    var open = weekday && hr >= 8 && hr < 18;
-    var text;
+    var open = weekday && hr >= 8 && hr < 18, text;
     if (open) text = 'Open now until 6 PM';
     else if (weekday && hr < 8) text = 'Opens at 8 AM today';
     else if (day === 'Sat') text = 'Saturday: by appointment';
@@ -47,58 +19,66 @@
     else text = 'Closed. Opens at 8 AM';
     document.querySelectorAll('[data-status]').forEach(function (el) { el.textContent = text; });
     document.querySelectorAll('[data-status-dot]').forEach(function (el) { el.classList.toggle('closed', !open); });
-  } catch (e) { /* static hours stay */ }
+  } catch (e) { /* the static hours stay */ }
 
-  // The logo's gear-and-wrench mark cranks like a wrench: once after the page loads, again on hover or focus.
-  var still = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  document.querySelectorAll('.logo').forEach(function (logo, n) {
-    var mark = logo.querySelector('.logo-mark');
-    if (!mark || still) return;
-    function turn(cls) {
-      if (mark.classList.contains('turn') || mark.classList.contains('turn-in')) return;
-      mark.classList.add(cls);
+  // The rack. One wrench is off the wall at a time; its painted outline stays behind.
+  var tools = Array.prototype.slice.call(document.querySelectorAll('.tool'));
+  var rack = document.querySelector('.rack');
+  var phone = window.matchMedia('(max-width: 900px)');
+  function take(tool, move) {
+    tools.forEach(function (t) {
+      var on = t === tool;
+      t.classList.toggle('is-out', on);
+      t.querySelector('.wrench').setAttribute('aria-expanded', on ? 'true' : 'false');
+    });
+    if (!tool || !move) return;
+    var target = phone.matches ? tool.querySelector('.wrench') : tool.querySelector('.job');
+    var top = target.getBoundingClientRect().top;
+    var head = document.querySelector('.top').offsetHeight;
+    if (phone.matches ? Math.abs(top - head) > 90 : top > window.innerHeight * .55 || top < head) {
+      var y = window.scrollY + top - (phone.matches ? head + 10 : Math.round(window.innerHeight * .4));
+      window.scrollTo({ top: y });
     }
-    mark.addEventListener('animationend', function () { mark.classList.remove('turn', 'turn-in'); });
-    logo.addEventListener('mouseenter', function () { turn('turn'); });
-    logo.addEventListener('focus', function () { turn('turn'); });
-    if (n === 0) turn('turn-in');
+  }
+  tools.forEach(function (t) {
+    t.querySelector('.wrench').addEventListener('click', function () {
+      rack.classList.add('settled');
+      if (phone.matches && t.classList.contains('is-out')) { take(null); return; }
+      take(t, true);
+    });
   });
-
-  // Phone menu.
-  var burger = document.querySelector('.burger');
-  var menu = document.getElementById('menu');
-  function setMenu(open) {
-    menu.classList.toggle('open', open);
-    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
-    burger.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
-    burger.querySelector('use').setAttribute('href', open ? '/icons.svg#close' : '/icons.svg#menu');
+  setTimeout(function () { rack.classList.add('settled'); }, 1600);
+  function fromHash(move) {
+    var b = location.hash.length > 1 && document.getElementById(location.hash.slice(1));
+    if (b && b.classList.contains('wrench')) take(b.closest('.tool'), move);
   }
-  burger.addEventListener('click', function () { setMenu(!menu.classList.contains('open')); });
-  menu.addEventListener('click', function (e) { if (e.target.closest('a')) setMenu(false); });
-  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && menu.classList.contains('open')) { setMenu(false); burger.focus(); } });
+  window.addEventListener('hashchange', function () { fromHash(true); });
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest('a[href^="#"]'); if (!a) return;
+    var b = document.getElementById(a.getAttribute('href').slice(1));
+    if (b && b.classList.contains('wrench')) { e.preventDefault(); history.replaceState(null, '', a.getAttribute('href')); take(b.closest('.tool'), true); }
+  });
+  if (phone.matches) take(null);
+  fromHash(true);
 
-  // Fade sections in as they come up.
-  var items = document.querySelectorAll('.job, .track-step, .review-quote, .shop-photo, .road-list li');
-  if ('IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-    var seen = new IntersectionObserver(function (list) {
-      list.forEach(function (it) { if (it.isIntersecting) { it.target.classList.add('in'); seen.unobserve(it.target); } });
-    }, { rootMargin: '0px 0px -10% 0px' });
-    items.forEach(function (el, i) {
-      el.classList.add('rv');
-      if (el.matches('.track-step, .road-list li')) el.style.transitionDelay = (Array.prototype.indexOf.call(el.parentNode.children, el) * 80) + 'ms';
-      seen.observe(el);
-    });
-  }
-
-  // Quote form: show the location field only for road calls. Never sends anything (mockup).
+  // "Get a free estimate" carries the wrench over to the form.
+  var pick = document.getElementById('job-pick');
   var form = document.getElementById('quote-form');
-  if (form) {
-    function where() { var r = form.querySelector('input[name="where"]:checked'); form.setAttribute('data-where', r ? r.value : 'shop'); }
-    form.addEventListener('change', function (e) { if (e.target.name === 'where') where(); });
-    where();
-    form.addEventListener('submit', function (e) {
-      e.preventDefault();
-      form.querySelector('.form-note').hidden = false;
+  function where() { var r = form.querySelector('input[name="where"]:checked'); form.setAttribute('data-where', r ? r.value : 'shop'); }
+  document.querySelectorAll('[data-job]').forEach(function (a) {
+    a.addEventListener('click', function () {
+      pick.value = a.getAttribute('data-job');
+      if (pick.value === 'Road calls') { form.querySelector('input[value="road"]').checked = true; where(); }
     });
-  }
+  });
+  form.addEventListener('change', function (e) { if (e.target.name === 'where') where(); });
+  where();
+  // Never sends anything while this is a mockup.
+  form.addEventListener('submit', function (e) { e.preventDefault(); form.querySelector('.form-note').hidden = false; });
+
+  // Tail lights come on and the mudflaps swing when you reach the end.
+  var tail = document.querySelector('.tail');
+  if ('IntersectionObserver' in window) {
+    new IntersectionObserver(function (l) { tail.classList.toggle('lit', l[0].isIntersecting); }, { threshold: .45 }).observe(tail);
+  } else tail.classList.add('lit');
 })();
